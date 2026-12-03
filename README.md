@@ -31,6 +31,7 @@ Kaldırmak için: **Ayarlar → Uygulamalar → Donanım Testi → Kaldır**.
 | **Performans Raporu** | İşlemci (tek/çok çekirdek, yük altında ısıl kararlılık), bellek bant genişliği ve gecikmesi, disk hızı. |
 | **İyileştirme** | Başlangıç programları, gereksiz dosya temizliği, sistem ayarları, Microsoft dışı servisler ve zamanlanmış görevler. Her değişiklik geri alınabilir. |
 | **Ağ** | Gecikme / paket kaybı teşhisi, yük altında gecikme (bufferbloat), DNS hız karşılaştırması ve otomatik en hızlı DNS (şifreli DNS dahil), ağ kartı güç ayarları. |
+| **Ağ → Discord Erişimi** | Discord engelini VPN kullanmadan, oyun pingini etkilemeden aşar. Bilgisayardaki VPN'leri (Cloudflare WARP vb.), eski GoodbyeDPI / zapret kurulumlarını ve kalıntılarını bulup temizler; ardından birden fazla yöntemi sırayla deneyip çalışanı kurar. Ping karşılaştırma testi içerir. |
 | **Oyun Performansı** | Oyun hazırlık kontrolü ve oyun içi FPS / %1 en düşük FPS / takılma (frametime) ölçümü, önce-sonra karşılaştırması. |
 | **RAM Testi** | XMP / D.O.C.P. sonrası bellek kararlılık testi. |
 
@@ -43,3 +44,5 @@ Kaldırmak için: **Ayarlar → Uygulamalar → Donanım Testi → Kaldır**.
 ## Üçüncü taraf bileşenler
 
 Oyun FPS ölçümü için [Intel PresentMon](https://github.com/GameTechDev/PresentMon) 2.6.0 (MIT lisansı, Copyright © 2017-2024 Intel Corporation) değiştirilmeden programla birlikte dağıtılır. Lisans metni kurulum klasöründeki `THIRD_PARTY_NOTICES.txt` dosyasındadır.
+
+Discord Erişimi bölümü [zapret](https://github.com/bol-van/zapret) (MIT) ve [GoodbyeDPI](https://github.com/ValdikSS/GoodbyeDPI) (Apache-2.0) araçlarını kullanır. Bu araçlar kurulum dosyasına **dahil değildir**; ilk kullanımda, onayınız alınarak resmi GitHub sürümlerinden indirilir ve kurulum klasöründeki `Tools\dpi` altına çıkarılır. WinDivert sürücüsü bazı antivirüslerce "riskli araç" olarak işaretlenebilir; bu durumda o klasörü antivirüs istisnalarına ekleyin.
